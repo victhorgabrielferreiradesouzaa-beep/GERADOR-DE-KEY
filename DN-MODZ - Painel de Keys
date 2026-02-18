@@ -1,0 +1,90 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://dn-modz.github.io/Gerador-dn-modz/
+Subject: DN-MODZ - Painel de Keys
+Date: Wed, 18 Feb 2026 10:35:19 -0300
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--yO9hgCbKcUH7RNj1W2qfUS1cdny7wLkwOlQLMcCuQo----"
+
+
+------MultipartBoundary--yO9hgCbKcUH7RNj1W2qfUS1cdny7wLkwOlQLMcCuQo----
+Content-Type: text/html
+Content-ID: <frame-18583CF180DA468B7EAF1A38D55D1338@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://dn-modz.github.io/Gerador-dn-modz/
+
+<!DOCTYPE html><html lang="pt-br"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-e88cac91-3dc9-4647-95f9-fd4857e21bd7@mhtml.blink" />
+    
+    <title>DN-MODZ - Painel de Keys</title>
+    
+</head>
+<body>
+
+    <div class="container" id="loginScreen">
+        <h1>DN-MODZ</h1>
+        <p>DIGITE A SENHA DE ACESSO:</p>
+        <input type="password" id="passInput" placeholder="SENHA AQUI...">
+        <div class="btn-group">
+            <button>ACESSAR PAINEL</button>
+        </div>
+    </div>
+
+    <div class="container" id="generatorScreen" style="display:none;">
+        <h1>DN-MODZ</h1>
+        <div id="keyBox">Aguardando geração...</div>
+        
+        <div class="btn-group">
+            <button>GERAR NOVA KEY</button>
+            <button class="btn-copy" id="copyBtn">COPIAR KEY</button>
+        </div>
+        <div class="footer">Sistema Seguro by DN-MODZ</div>
+    </div>
+
+    
+
+
+</body></html>
+------MultipartBoundary--yO9hgCbKcUH7RNj1W2qfUS1cdny7wLkwOlQLMcCuQo----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: Orbitron; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/orbitron/v35/yMJRMIlzdpvBhQQL_Qq7dy1biN15.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Orbitron; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/orbitron/v35/yMJRMIlzdpvBhQQL_Qq7dy1biN15.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--yO9hgCbKcUH7RNj1W2qfUS1cdny7wLkwOlQLMcCuQo----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-e88cac91-3dc9-4647-95f9-fd4857e21bd7@mhtml.blink
+
+@charset "utf-8";
+
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap");
+
+body { background: linear-gradient(135deg, rgb(15, 5, 29) 0%, rgb(5, 2, 10) 100%); color: rgb(224, 224, 224); font-family: Orbitron, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0px; overflow: hidden; }
+
+body::before { content: ""; position: absolute; width: 500px; height: 500px; background: radial-gradient(circle, rgba(138, 43, 226, 0.2) 0%, rgba(0, 0, 0, 0) 70%); top: -100px; left: -100px; z-index: 0; }
+
+.container { background: rgba(10, 5, 20, 0.95); border: 2px solid rgb(138, 43, 226); box-shadow: rgba(138, 43, 226, 0.5) 0px 0px 30px; padding: 40px; border-radius: 25px; max-width: 450px; width: 90%; text-align: center; z-index: 10; position: relative; }
+
+h1 { color: rgb(162, 91, 226); text-shadow: rgb(138, 43, 226) 0px 0px 15px; margin-bottom: 30px; font-size: 2.5em; }
+
+input[type="password"] { background: rgb(13, 7, 26); border: 1px solid rgb(138, 43, 226); padding: 15px; border-radius: 10px; color: rgb(255, 255, 255); width: 80%; margin-bottom: 20px; text-align: center; font-family: Orbitron, sans-serif; outline: none; }
+
+#keyBox { background: rgb(13, 7, 26); color: rgb(0, 255, 127); border: 1px dashed rgb(0, 255, 127); padding: 20px; border-radius: 12px; margin: 25px 0px; font-size: 1.1em; word-break: break-all; box-shadow: rgba(0, 255, 127, 0.2) 0px 0px 10px inset; display: none; }
+
+.btn-group { display: flex; flex-direction: column; gap: 15px; }
+
+button { background: rgb(138, 43, 226); color: white; border: none; padding: 15px 30px; border-radius: 10px; cursor: pointer; font-size: 1em; font-family: Orbitron, sans-serif; transition: 0.3s; text-transform: uppercase; letter-spacing: 2px; }
+
+button:hover { background: rgb(162, 91, 226); box-shadow: rgba(138, 43, 226, 0.8) 0px 0px 20px; transform: scale(1.05); }
+
+.btn-copy { background: rgb(43, 43, 226); display: none; }
+
+.btn-copy:hover { background: rgb(75, 75, 226); box-shadow: rgba(43, 43, 226, 0.8) 0px 0px 20px; }
+
+.footer { margin-top: 25px; font-size: 0.7em; color: rgb(85, 85, 85); }
+------MultipartBoundary--yO9hgCbKcUH7RNj1W2qfUS1cdny7wLkwOlQLMcCuQo------
